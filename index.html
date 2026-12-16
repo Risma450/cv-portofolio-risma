@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Menyanyi - Rismawati Pabaru</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        skyBlue: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 50%, #f0f9ff 100%);
+        }
+    </style>
+</head>
+<body class="bg-skyBlue-50 text-slate-800 antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-skyBlue-600 tracking-wide flex items-center gap-2">
+                <i class="fa-solid font-music text-skyBlue-500"></i> Rismawati Pabaru
+            </h1>
+            <nav class="hidden md:flex space-x-6 font-medium text-slate-600">
+                <a href="#tentang" class="hover:text-skyBlue-600 transition">Tentang</a>
+                <a href="#keahlian" class="hover:text-skyBlue-600 transition">Keahlian & Genre</a>
+                <a href="#pengalaman" class="hover:text-skyBlue-600 transition">Pengalaman</a>
+                <a href="#galeri" class="hover:text-skyBlue-600 transition">Galeri</a>
+                <a href="#kontak" class="hover:text-skyBlue-600 transition">Kontak</a>
+            </nav>
+            <a href="#kontak" class="bg-skyBlue-400 hover:bg-skyBlue-500 text-white px-5 py-2 rounded-full font-medium shadow-md transition transform hover:scale-105">
+                Hubungi Saya
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen gradient-bg flex items-center pt-24 pb-12">
+        <div class="max-w-6x1 mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <!-- Dynamic Round Profile Picture -->
+            <div class="flex justify-center relative">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-8 border-white shadow-2x1 ring-4 ring-skyBlue-300">
+                    <img src="profil.jpeg" alt="Foto Rismawati Pabaru" class="profile-img">
+                </div>
+                <!-- Musical Note Decorative Elements -->
+                <div class="absolute -top-4 left-10 text-skyBlue-400 text-3xl animate-bounce"><i class="fa-solid fa-music"></i></div>
+                <div class="absolute bottom-4 right-10 text-skyBlue-500 text-2xl animate-pulse"><i class="fa-solid fa-compact-disc"></i></div>
+            </div>
+
+            <!-- Intro Text -->
+            <div class="text-center md:text-left">
+                <span class="bg-skyBlue-200 text-skyBlue-700 font-semibold px-4 py-1.5 rounded-full text-sm inline-block mb-4">
+                    🎤 Vokalis / Penyanyi Performance
+                </span>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-800 leading-tight mb-4">
+                    Halo, Saya <br><span class="text-skyBlue-500">Rismawati Pabaru</span>
+                </h2>
+                <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                    Menyalurkan emosi dan cerita melalui nada. Berpengalaman mengisi berbagai acara musik, paduan suara, serta pertunjukan live dengan warna suara yang hangat dan fleksibel.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="#audio" class="bg-skyBlue-500 hover:bg-skyBlue-600 text-white px-6 py-3 rounded-full font-semibold shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-play"></i> Dengarkan Vokal
+                    </a>
+                    <a href="#kontak" class="border-2 border-skyBlue-400 text-skyBlue-600 hover:bg-skyBlue-100 px-6 py-3 rounded-full font-semibold transition">
+                        Unduh CV (PDF)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian & Jenis Vokal Section -->
+    <section id="keahlian" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-slate-800">Keahlian & Genre Musik</h3>
+                <p class="text-skyBlue-600 font-medium mt-2">Karakter Vokal & Spesialisasi</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-6 rounded-2xl bg-skyBlue-50 border border-skyBlue-100 shadow-sm hover:shadow-md transition text-center">
+                    <div class="w-14 h-14 bg-skyBlue-200 text-skyBlue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-microphone-lines"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2 text-slate-800">Tipe Vokal</h4>
+                    <p class="text-slate-600 text-sm">Mezzo-Soprano dengan kontrol vokal jernih, improvisasi emosional, serta teknik pernapasan diaphragmatic yang stabil.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-6 rounded-2xl bg-skyBlue-50 border border-skyBlue-100 shadow-sm hover:shadow-md transition text-center">
+                    <div class="w-14 h-14 bg-skyBlue-200 text-skyBlue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-guitar"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2 text-slate-800">Genre Musik</h4>
+                    <p class="text-slate-600 text-sm">Pop, Ballad, Acoustic, R&B, dan Paduan Suara (Choir/Harmonisasi Suara).</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-6 rounded-2xl bg-skyBlue-50 border border-skyBlue-100 shadow-sm hover:shadow-md transition text-center">
+                    <div class="w-14 h-14 bg-skyBlue-200 text-skyBlue-600 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h4 class="font-bold text-xl mb-2 text-slate-800">Kemampuan Lain</h4>
+                    <p class="text-slate-600 text-sm">Penguasaan Panggung (Stage Presence), Harmonisasi Suara Duo/Group, & Pembuatan Aransemen Vokal Sederhana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman & Prestasi -->
+    <section id="pengalaman" class="py-16 bg-skyBlue-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-slate-800">Pengalaman Menyanyi</h3>
+                <p class="text-skyBlue-600 font-medium mt-2">Jejak Langkah & Penampilan</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Item 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-skyBlue-400 flex flex-col md:flex-row justify-between md:items-center gap-2">
+                    <div>
+                        <h4 class="font-bold text-lg text-slate-800">Vokalis utama - Wedding & Event Band</h4>
+                        <p class="text-slate-600 text-sm">Mengisi acara pernikahan, gala dinner, dan pertunjukan akustik kafe.</p>
+                    </div>
+                    <span class="text-xs bg-skyBlue-100 text-skyBlue-700 px-3 py-1 rounded-full w-fit">2023 - Sekarang</span>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-skyBlue-400 flex flex-col md:flex-row justify-between md:items-center gap-2">
+                    <div>
+                        <h4 class="font-bold text-lg text-slate-800">Juara 1 Lomba Solo Vokal Pop</h4>
+                        <p class="text-slate-600 text-sm">Kompetisi Seni & Musik Tingkat Wilayah/Universitas.</p>
+                    </div>
+                    <span class="text-xs bg-skyBlue-100 text-skyBlue-700 px-3 py-1 rounded-full w-fit">2022</span>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-skyBlue-400 flex flex-col md:flex-row justify-between md:items-center gap-2">
+                    <div>
+                        <h4 class="font-bold text-lg text-slate-800">Anggota Paduan Suara / Tim Sopran</h4>
+                        <p class="text-slate-600 text-sm">Tampil dalam Konser Tahunan dan Acara Kenegaraan/Daerah.</p>
+                    </div>
+                    <span class="text-xs bg-skyBlue-100 text-skyBlue-700 px-3 py-1 rounded-full w-fit">2021 - 2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Poin Penting CV Menyanyi Guide -->
+    <section class="py-16 bg-white">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-slate-800">Tips: Apa Saja yang Perlu Dimasukkan dalam CV Menyanyi?</h3>
+                <p class="text-skyBlue-600 font-medium mt-1">Panduan agar CV bernyanyi Rismawati Pabaru terlihat profesional</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-5 border border-skyBlue-200 rounded-xl bg-skyBlue-50/50">
+                    <h5 class="font-bold text-skyBlue-700 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i> 1. Profil Ringkas & Karakter Suara
+                    </h5>
+                    <p class="text-slate-600 text-sm">Jelaskan jangkauan vokal (Alto/Mezzo-Soprano/Soprano) dan warna suara Anda dalam 2-3 kalimat menarik.</p>
+                </div>
+                <div class="p-5 border border-skyBlue-200 rounded-xl bg-skyBlue-50/50">
+                    <h5 class="font-bold text-skyBlue-700 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i> 2. Link Demo Audio/Video (Portofolio)
+                    </h5>
+                    <p class="text-slate-600 text-sm">Sertakan link YouTube, Spotify, atau Instagram/TikTok yang menampilkan penampilan bernyanyi terbaik Anda.</p>
+                </div>
+                <div class="p-5 border border-skyBlue-200 rounded-xl bg-skyBlue-50/50">
+                    <h5 class="font-bold text-skyBlue-700 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i> 3. Pengalaman Panggung (Stage Experience)
+                    </h5>
+                    <p class="text-slate-600 text-sm">Tuliskan nama acara, tempat, dan peran Anda (Soloist, Backing Vocal, Choir Member, Band Vocalist).</p>
+                </div>
+                <div class="p-5 border border-skyBlue-200 rounded-xl bg-skyBlue-50/50">
+                    <h5 class="font-bold text-skyBlue-700 mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i> 4. Kejuaraan / Prestasi Musik
+                    </h5>
+                    <p class="text-slate-600 text-sm">Sebutkan penghargaan atau kompetisi bernyanyi yang pernah Anda ikuti dan menangkan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Kontak -->
+    <footer id="kontak" class="bg-slate-900 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-2xl font-bold mb-4">Tertarik Bekerja Sama atau Mengundang Perform?</h3>
+            <p class="text-slate-400 mb-6">Hubungi Rismawati Pabaru untuk pertunjukan live, sesi rekaman, atau kolaborasi musik.</p>
+            <div class="flex justify-center gap-6 mb-8 text-2xl text-skyBlue-300">
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="text-xs text-slate-500">&copy; 2026 Rismawati Pabaru. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
